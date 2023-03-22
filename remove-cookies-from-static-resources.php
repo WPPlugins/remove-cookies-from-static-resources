@@ -4,7 +4,6 @@ Plugin Name: Remove cookies from static resources
 Description: It removes cookies from the requests to static resources for the modern browsers.
 Author: Jose Mortellaro
 Author URI: https://josemortellaro.com/
-Plugin URI: https://josemortellaro.com/remove-cookies-from-static-resources/
 Domain Path: /languages/
 Text Domain: remove-cookies-from-static-resources
 Version: 0.0.1
